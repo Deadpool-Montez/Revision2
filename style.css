@@ -1,0 +1,36 @@
+#ronaldo-photo{
+    width: 100px;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+#AboutCristiano{
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 2%;
+    margin-right: 2%;
+    background-image: url("https://sunlakeperch.com/wp-content/uploads/2024/11/cristiano-ronaldo-at-a-young-age-e1732120583508.webp");
+    background-size: cover;
+    background-repeat: none;
+    padding-left: 2%;
+    padding-right: 2%;
+    font-size: 135%;
+
+}
+
+#HisStory{
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 2%;
+    margin-right: 2%;
+    background-image: url("https://sunlakeperch.com/wp-content/uploads/2024/11/cristiano-ronaldo-at-a-young-age-e1732120583508.webp");
+    background-size: cover;
+    background-repeat: none;
+    padding-left: 2%;
+    padding-right: 2%;
+    font-size: 135%;
+
+
+}
+
